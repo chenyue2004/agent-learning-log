@@ -18,3 +18,9 @@
 - 本周学到的 3 件事：
 - 仍然困惑的 2 个问题：
 - 下周要验证的 1 件事：
+
+## 我的概念图
+
+![Agent 概念分层图](concept-map.png)
+
+- 文件：[concept-map.png](concept-map.png)
